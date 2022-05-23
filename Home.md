@@ -1,5 +1,7 @@
 Welcome to the mathPacket wiki!
 
+# ALL INPUTS FOR ANGLES ARE IN DEGREES. THIS IS FOR EASE OF USE DUE TO RADIANS BEING NOT USER FRIENDLY TO ENTER.
+
 Some of the equations may have slightly different outputs than the way your triangle is arranged, where often it asked for side a, b, or c, and will output based on these parameters. This means that if you use (for example) law of cosines, it assigns the provided angle to C, no matter if it is named differently on your triangle. When looking at the dump at the end, just correlate the given values that you inputted to what their equivalent is, and you can readjust from there. 
 
 EX) 
